@@ -1,0 +1,17 @@
+[package]
+name = "katman"
+version = "1.0.0"
+edition = "2021"
+authors = ["The.Mefa"]
+license = "MIT"
+description = "Give every job its own Windows desktop"
+
+# Bilerek boş: dışarıdan hiç kütüphane kullanılmıyor.
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
