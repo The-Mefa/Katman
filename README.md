@@ -68,6 +68,8 @@ You need [Rust](https://rustup.rs) and the Visual Studio C++ build tools. Then r
 
 ## License
 
-[MIT](LICENSE). Do what you like with it.
+Katman is free for everyone. Use it at home, at school or at work, change it, share it. Just don't sell it.
+
+The details are in [LICENSE](LICENSE) (MIT + Commons Clause).
 
 Made by **The.Mefa**

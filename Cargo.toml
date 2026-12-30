@@ -3,7 +3,7 @@ name = "katman"
 version = "1.0.0"
 edition = "2021"
 authors = ["The.Mefa"]
-license = "MIT"
+license-file = "LICENSE"
 description = "Give every job its own Windows desktop"
 
 # Bilerek boş: dışarıdan hiç kütüphane kullanılmıyor.

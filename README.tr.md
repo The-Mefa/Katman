@@ -68,6 +68,8 @@ Olabilir, çoğunu o dili ana dili gibi bilen biri kontrol etmedi. [`diller`](di
 
 ## Lisans
 
-[MIT](LICENSE). İstediğin gibi kullan.
+Katman herkese bedava. Evde, okulda, iş yerinde kullanabilir, değiştirebilir, paylaşabilirsin. Tek şey: satamazsın.
+
+Ayrıntısı [LICENSE](LICENSE) dosyasında (MIT + Commons Clause).
 
 Yapımcı: **The.Mefa**
